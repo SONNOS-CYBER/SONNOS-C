@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "url": "https://github.com/SONNOS-CYBER/SONNOS-C/releases/latest",
   "download_url": "",
-  "notes": "แก้ไขข้อผิดพลาด Security validation failure (PID not found) ตอนรีสตาร์ตอัปเดตอัตโนมัติ โดยล้างตัวแปรสภาพแวดล้อมของ PyInstaller ก่อนรันสคริปต์อัปเดต และลบข้อความ OFFLINE • LOCAL CONFIG ออกจากหน้าจอหลัก"
+  "notes": "แก้ไขสคริปต์อัปเดตอัตโนมัติ (.bat) ให้ลองย้ายไฟล์ทับซ้ำจนกว่าไฟล์เก่าจะคลายล็อก และใช้ ping แทน timeout เพื่อความเสถียรในโหมดซ่อนหน้าต่าง, เพิ่มปุ่ม 'เช็คเวอร์ชั่น' ที่มุมซ้ายล่างพร้อมหน้าต่างแจ้งผลสถานะ"
 }
