@@ -1,6 +1,6 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "url": "https://github.com/SONNOS-CYBER/SONNOS-C/releases/latest",
   "download_url": "",
-  "notes": "แก้ไขตรวจการตายไม่ให้ยืนยันการตายหากยังไม่พบข้อความหรือภาพหน้าต่างตายภายใน 10 วินาที, แก้ไขตรวจ HP ต่ำโหมดวิงให้กดตามจำนวนครั้งที่ตั้ง (escape_burst_presses) แล้วเช็ค HP ใหม่ทันที"
+  "notes": "แก้ไข _apply_update.bat ให้รอปิดโปรเซสด้วย IMAGENAME แทน PID เพื่อรองรับ PyInstaller --onefile และนำ DETACHED_PROCESS ออกจาก subprocess.Popen เพื่อให้สคริปต์อัปเดตทำงานจนจบไม่ค้าง"
 }
