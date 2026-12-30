@@ -1,6 +1,6 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "url": "https://github.com/SONNOS-CYBER/SONNOS-C/releases/latest",
   "download_url": "",
-  "notes": "แก้ไข _apply_update.bat ให้รอปิดโปรเซสด้วย IMAGENAME แทน PID เพื่อรองรับ PyInstaller --onefile และนำ DETACHED_PROCESS ออกจาก subprocess.Popen เพื่อให้สคริปต์อัปเดตทำงานจนจบไม่ค้าง"
+  "notes": "หยุดพัก Thread ตรวจ HP และ Blacklist ระหว่างหน่วงเวลาหลังวิงพร้อมเผื่อเวลานิ่งหน้าจอ 1.0 วินาที, เพิ่มการตรวจซ้ำยืนยันค่า HP ต่ำ 2 รอบติด (ห่างรอบละ 0.2 วินาที) ทั้งในลูปหลักและ Thread ก่อนสั่งหนีเพื่อป้องกันการอ่านเลือดเพี้ยน"
 }
